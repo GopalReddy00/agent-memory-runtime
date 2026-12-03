@@ -72,7 +72,7 @@
     "@types/node": "^26.6.6",
     "mongodb": "^7.9.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "publishConfig": {
     "access": "public"
